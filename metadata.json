@@ -1,0 +1,8 @@
+{
+  "name": "Meridian Search",
+  "description": "A fast, citation-grounded web search engine with instant utilities, editorial answers, and source verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
